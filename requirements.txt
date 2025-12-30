@@ -1,0 +1,22 @@
+# Core dependencies for BERT sequence classification fine-tuning
+transformers>=4.30.0
+datasets>=2.12.0
+evaluate>=0.4.0
+accelerate>=0.20.0
+torch>=2.0.0
+numpy>=1.24.0
+tqdm>=4.65.0
+
+# Optional but recommended
+# For better performance on CPU
+# torch-audio  # Uncomment if needed
+
+# For visualization (optional)
+# matplotlib>=3.7.0
+# seaborn>=0.12.0
+
+# For experiment tracking (optional)
+# wandb>=0.15.0
+# tensorboard>=2.13.0
+
+
